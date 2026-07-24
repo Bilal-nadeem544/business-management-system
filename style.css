@@ -33,18 +33,18 @@ body{
 .brand-bar{
   display: flex;
   align-items: center;
-  gap: 10px;
+  gap: 12px;
   margin-bottom: 24px;
 }
 
 .brand-logo{
-  width: 34px;
-  height: 34px;
+  width: 56px;
+  height: 56px;
   object-fit: contain;
 }
 
 .brand-name{
-  font-size: 15px;
+  font-size: 18px;
   font-weight: 700;
   color: var(--text);
   letter-spacing: 0.3px;
